@@ -1,4 +1,6 @@
 "use client"
+//app
+
 import { useState } from "react"
 import { AlertTriangle, Users, Bell, TrendingUp, CreditCard, Trophy, Star, X, ChevronRight, Filter } from "lucide-react"
 import { cn } from "@/lib/utils"
